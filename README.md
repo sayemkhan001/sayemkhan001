@@ -14,7 +14,7 @@ I enjoy learning by building projects and continuously improving my problem-solv
 * 💻 Currently focused on **JavaScript & Frontend Development**
 * 🌱 Learning **React.js**
 * 🔨 Building projects to improve my skills
-* 🎯 Goal: Become a professional **Frontend Developer**
+* 🎯 Goal: Become a professional **Full Stack Developer**
 
 ---
 
@@ -43,29 +43,6 @@ I enjoy learning by building projects and continuously improving my problem-solv
 
 ---
 
-## 📚 My Learning Journey
-
-```text
-HTML & CSS
-     ↓
-JavaScript
-     ↓
-DOM & Events
-     ↓
-ES6+
-     ↓
-APIs & Async JavaScript
-     ↓
-Git & GitHub
-     ↓
-React.js
-     ↓
-Node.js
-     ↓
-MERN Stack
-```
-
----
 
 ## 🎯 2026 Goals
 
