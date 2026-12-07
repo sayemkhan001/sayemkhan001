@@ -1,58 +1,60 @@
-<h1 align="center">Hi, I'm Sayem Khan 👋</h1>
-<h3 align="center">Software Engineering student & aspiring full-stack developer</h3>
-
+<!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=3B82F6&center=true&vCenter=true&width=500&lines=Building+clean%2C+useful+software;Learning+something+new+every+day;Open+to+internships+%26+part-time+IT+roles" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0b1220,50:1e3a8a,100:3b82f6&text=Sayem%20Khan&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Software%20Engineer%20%7C%20Problem%20Solver%20%7C%20Lifelong%20Learner&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-1e3a8a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=60A5FA&center=true&vCenter=true&width=620&lines=Turning+requirements+into+working+software;Clean+code.+Clear+thinking.+Real+results.;Open+to+internships+%26+part-time+IT+roles" alt="Typing animation" />
+</p>
+
+<p align="center">
+  <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/🌐_Portfolio-1e3a8a?style=for-the-badge" /></a>
   <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-0b1220?style=for-the-badge&logo=gmail&logoColor=60a5fa" /></a>
 </p>
 
----
+<!-- ===================== ABOUT ===================== -->
+## 👨‍💻 About Me
 
-### 🧑‍💻 About Me
-- 🎓 Software Engineering student with a focus on requirements engineering, systems analysis & design, and clean code
-- 🔭 Currently working on: **YOUR_CURRENT_PROJECT**
-- 🌱 Currently learning: **YOUR_CURRENT_FOCUS (e.g. React, TypeScript, Node.js)**
-- 💼 Looking for: **part-time / internship IT opportunities**
-- 🌍 Interested in pursuing postgraduate study in Europe
-- 💬 Ask me about: **software engineering, web development, project work**
+```text
+┌──────────────────────────────────────────────────────┐
+│  👤  Sayem Khan                                      │
+│  🎓  Software Engineering                            │
+│  🧠  Focus: requirements, systems design, web dev    │
+│  🎯  Goal: build reliable software that people use   │
+│  🌍  Planning postgraduate study in Europe           │
+│  💼  Seeking: internships & part-time IT roles       │
+└──────────────────────────────────────────────────────┘
+```
 
----
+I like understanding a problem properly before writing a single line of code. My background in **requirements engineering and systems analysis & design** helps me build software that actually fits what users need, not just what compiles.
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,java,mysql,git,github,figma,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,java,mysql,git,github,figma,vscode&theme=dark" />
 </p>
 
-> Edit the icon list to match only what you actually use. Full list of icon names: skillicons.dev
+## 🚀 What I'm Working On
 
----
+| | |
+|---|---|
+| 🔨 **Building** | My personal portfolio website (dark-blue, single-page) |
+| 📚 **Learning** | Data structures, algorithms, and modern web frameworks |
+| 🎓 **Exploring** | Master's programs in Europe |
+| 🤝 **Open to** | Collaboration on student and open-source projects |
 
-### 📌 Featured Projects
+## 📌 Featured Projects
 
-| Project | Description | Tech |
-|--------|-------------|------|
-| [**Project One**](https://github.com/YOUR_USERNAME/project-one) | One line on what it does and why it matters | `React` `Node.js` |
-| [**Project Two**](https://github.com/YOUR_USERNAME/project-two) | One line on what it does and why it matters | `Python` `MySQL` |
-| [**Portfolio Website**](https://github.com/YOUR_USERNAME/portfolio) | My personal portfolio site | `HTML` `CSS` `JS` |
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  ⭐ Thanks for visiting! Feel free to connect or collaborate.
-</p>
-
+<table>
+  <tr>
+    <td width="50%">
+      <h3>📘 Library Management System</h3>
+      <p>System analysis and design project covering requirements, process modelling, and documentation for a university library.</p>
+      <code>UML</code> <code>SAD</code> <code>Documentation</code>
+    </td>
+    <td width="50%">
+      <h3>🌐 Portfolio Website</h3>
+      <p>Responsive single-page portfolio with hero, projects, experience and contact sections.</p>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+    </td>
