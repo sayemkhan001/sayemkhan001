@@ -14,20 +14,6 @@
 </p>
 
 <!-- ===================== ABOUT ===================== -->
-## 👨‍💻 About Me
-
-```text
-┌──────────────────────────────────────────────────────┐
-│  👤  Sayem Khan                                      │
-│  🎓  Software Engineering                            │
-│  🧠  Focus: requirements, systems design, web dev    │
-│  🎯  Goal: build reliable software that people use   │
-│  🌍  Planning postgraduate study in Europe           │
-│  💼  Seeking: internships & part-time IT roles       │
-└──────────────────────────────────────────────────────┘
-```
-
-I like understanding a problem properly before writing a single line of code. My background in **requirements engineering and systems analysis & design** helps me build software that actually fits what users need, not just what compiles.
 
 ## 🛠️ Tech Stack
 
